@@ -1,6 +1,126 @@
 {
-  "generated_at": "2026-12-01T07:00:01.647274+09:00",
+  "generated_at": "2026-12-01T15:00:01.229345+09:00",
   "timeline": [
+    {
+      "date": "2026-12-01",
+      "time": "10:03",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Aphex Twin - Flim (Extended Version)",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Aphex+Twin/_/Flim+(Extended+Version)"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:59",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "パソコン音楽クラブ / PASOCOM MUSIC CLUB - Time to renew",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E9%9F%B3%E6%A5%BD%E3%82%AF%E3%83%A9%E3%83%96+%2F+PASOCOM+MUSIC+CLUB/_/Time+to+renew"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:53",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Daft Punk - Instant Crush  ft. Julian Casablancas",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Daft+Punk/_/Instant+Crush++ft.+Julian+Casablancas"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:48",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Nujabes / Luv (sic) pt1 - Luv (sic) Grand Finale",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Nujabes+%2F+Luv+(sic)+pt1/_/Luv+(sic)+Grand+Finale"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:42",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Nujabes / Luv (sic) pt1 - Luv (sic) pt5",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Nujabes+%2F+Luv+(sic)+pt1/_/Luv+(sic)+pt5"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:37",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Nujabes / Luv (sic) pt1 - Luv (sic) pt4",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Nujabes+%2F+Luv+(sic)+pt1/_/Luv+(sic)+pt4"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:30",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Nujabes / Luv (sic) pt1 - Luv (sic) pt3",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Nujabes+%2F+Luv+(sic)+pt1/_/Luv+(sic)+pt3"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:26",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Nujabes / Luv (sic) pt1 - Luv (sic) pt2",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Nujabes+%2F+Luv+(sic)+pt1/_/Luv+(sic)+pt2"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:17",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Nujabes / Luv (sic) pt1 - Luv (sic)",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Nujabes+%2F+Luv+(sic)+pt1/_/Luv+(sic)"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:16",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "絶対に知っておきたい近代都市計画の４大理論―あなたの街の祖先たち― - 線形都市―街は続くよ、どこまでも？",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E7%B5%B6%E5%AF%BE%E3%81%AB%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%8D%E3%81%9F%E3%81%84%E8%BF%91%E4%BB%A3%E9%83%BD%E5%B8%82%E8%A8%88%E7%94%BB%E3%81%AE%EF%BC%94%E5%A4%A7%E7%90%86%E8%AB%96%E2%80%95%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%A1%97%E3%81%AE%E7%A5%96%E5%85%88%E3%81%9F%E3%81%A1%E2%80%95/_/%E7%B7%9A%E5%BD%A2%E9%83%BD%E5%B8%82%E2%80%95%E8%A1%97%E3%81%AF%E7%B6%9A%E3%81%8F%E3%82%88%E3%80%81%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%82%82%EF%BC%9F"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:07",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "日本の実在の地形だけで作ってみた - 航空写真",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%AE%9F%E5%9C%A8%E3%81%AE%E5%9C%B0%E5%BD%A2%E3%81%A0%E3%81%91%E3%81%A7%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F/_/%E8%88%AA%E7%A9%BA%E5%86%99%E7%9C%9F"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:01",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Mokkorea - Akira,Jeans - Dreams",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Mokkorea/_/Akira,Jeans+-+Dreams"
+    },
     {
       "date": "2026-12-01",
       "time": "09:00",
@@ -9,6 +129,236 @@
       "text": "2026-12-01 雲 8.3℃ (8.3〜8.3℃)",
       "is_boost": false,
       "has_media": false
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:41",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "ヘアピンまみれ Hairpin Mamire - 30万人記念に石碑を作ってみた",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E3%83%98%E3%82%A2%E3%83%94%E3%83%B3%E3%81%BE%E3%81%BF%E3%82%8C+Hairpin+Mamire/_/30%E4%B8%87%E4%BA%BA%E8%A8%98%E5%BF%B5%E3%81%AB%E7%9F%B3%E7%A2%91%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:32",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "G. Cook - 7G (7 Minute Mix)",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/G.+Cook/_/7G+(7+Minute+Mix)"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:27",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Grimes - Oblivion",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Grimes/_/Oblivion"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:23",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "中島みゆき公式チャンネル - 時代",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB/_/%E6%99%82%E4%BB%A3"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:17",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "向井秀徳アコースティック&エレクトリック - ざーざー雨",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E5%90%91%E4%BA%95%E7%A7%80%E5%BE%B3%E3%82%A2%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF&%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF/_/%E3%81%96%E3%83%BC%E3%81%96%E3%83%BC%E9%9B%A8"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:13",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Tulip - 青春の影",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Tulip/_/%E9%9D%92%E6%98%A5%E3%81%AE%E5%BD%B1"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:09",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "中島みゆき公式チャンネル - 悪女",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB/_/%E6%82%AA%E5%A5%B3"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:06",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "ちあきなおみ - 喝采",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E3%81%A1%E3%81%82%E3%81%8D%E3%81%AA%E3%81%8A%E3%81%BF/_/%E5%96%9D%E9%87%87"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:01",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "チューリップ - 心の旅",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%83%E3%83%97/_/%E5%BF%83%E3%81%AE%E6%97%85"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:49",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "神回トークラジオ - 『神回』太田光とNHK喫煙所事件 #270｜ジュニア×ケンコバ",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E7%A5%9E%E5%9B%9E%E3%83%88%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%B8%E3%82%AA/_/%E3%80%8E%E7%A5%9E%E5%9B%9E%E3%80%8F%E5%A4%AA%E7%94%B0%E5%85%89%E3%81%A8NHK%E5%96%AB%E7%85%99%E6%89%80%E4%BA%8B%E4%BB%B6+%23270%EF%BD%9C%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2%C3%97%E3%82%B1%E3%83%B3%E3%82%B3%E3%83%90"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:44",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Stay With Me - Eraldo Bernocchi, Harold Budd, Robin Guthrie (Winter Garden )",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Stay+With+Me/_/Eraldo+Bernocchi,+Harold+Budd,+Robin+Guthrie+(Winter+Garden+)"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:39",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "The One Who is Torn Apart - Yasunori Mitsuda (Xenogears OST )",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/The+One+Who+is+Torn+Apart/_/Yasunori+Mitsuda+(Xenogears+OST+)"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:36",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Overture (序曲 2024mix) - Hiroshi Miyagawa, Symphonic Orchestra Yamato",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Overture+(%E5%BA%8F%E6%9B%B2+2024mix)/_/Hiroshi+Miyagawa,+Symphonic+Orchestra+Yamato"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:33",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "The Kiss - Harold Budd (The White Arcades )",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/The+Kiss/_/Harold+Budd+(The+White+Arcades+)"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:30",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Nagato's Confession (長門の告白) - Satoru Kosaki (Haruhi Suzumiya OST )",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Nagato%27s+Confession+(%E9%95%B7%E9%96%80%E3%81%AE%E5%91%8A%E7%99%BD)/_/Satoru+Kosaki+(Haruhi+Suzumiya+OST+)"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:25",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Scenic - Kazumi Totaka (Wii Photo Channel )",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Scenic/_/Kazumi+Totaka+(Wii+Photo+Channel+)"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:20",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Let Me Be With You - Round Table ft. Nino",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Let+Me+Be+With+You/_/Round+Table+ft.+Nino"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:16",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "マフィン大作戦 - Qypthone",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E3%83%9E%E3%83%95%E3%82%A3%E3%83%B3%E5%A4%A7%E4%BD%9C%E6%88%A6/_/Qypthone"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:11",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Melody - Qypthone",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Melody/_/Qypthone"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:06",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "You Are My Music - hi-posi",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/You+Are+My+Music/_/hi-posi"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "07:02",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "おやすみ - CAPSULE",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF/_/CAPSULE"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "06:56",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "Who Are You? - GIRLS BE",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/Who+Are+You%3F/_/GIRLS+BE"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "06:54",
+      "src_id": 4,
+      "src_type": "lastfm",
+      "text": "ビー・ウィー・ハント楽団 - Somebody Stole My Gal",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://www.last.fm/music/%E3%83%93%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%BB%E3%83%8F%E3%83%B3%E3%83%88%E6%A5%BD%E5%9B%A3/_/Somebody+Stole+My+Gal"
     },
     {
       "date": "2026-11-30",
