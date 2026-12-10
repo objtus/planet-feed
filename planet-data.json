@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-10T23:00:01.551939+09:00",
+  "generated_at": "2026-12-11T07:00:01.182599+09:00",
   "timeline": [
+    {
+      "date": "2026-12-11",
+      "time": "09:00",
+      "src_id": 7,
+      "src_type": "weather",
+      "text": "2026-12-11 厚い雲 12.2℃ (12.2〜12.2℃)",
+      "is_boost": false,
+      "has_media": false
+    },
     {
       "date": "2026-12-10",
       "time": "09:00",
@@ -46,6 +55,16 @@
       "text": "2026-12-09 曇りがち 17.2℃ (17.2〜17.2℃)",
       "is_boost": false,
       "has_media": false
+    },
+    {
+      "date": "2026-12-09",
+      "time": "07:00",
+      "src_id": 8,
+      "src_type": "github",
+      "text": "objtus/planet-feed: Push 1件: Update planet feed (2026-12-09 07:00 JST)",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://github.com/objtus/planet-feed"
     },
     {
       "date": "2026-12-08",
@@ -6044,163 +6063,6 @@
       "is_boost": false,
       "has_media": false,
       "url": "https://www.last.fm/music/Aphex+Twin/_/Orphans"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "23:50",
-      "src_id": 18,
-      "src_type": "screen_time",
-      "text": "スクリーンタイム: 2時間50分",
-      "is_boost": false,
-      "has_media": false
-    },
-    {
-      "date": "2026-11-11",
-      "time": "23:10",
-      "src_id": 10,
-      "src_type": "photo",
-      "text": "写真 0枚",
-      "is_boost": false,
-      "has_media": false
-    },
-    {
-      "date": "2026-11-11",
-      "time": "20:34",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sting - Englishman in New York",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sting/_/Englishman+in+New+York"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "20:25",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Teruo Nakamura - Morning Mist / Steppin' With Lord",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Teruo+Nakamura/_/Morning+Mist+%2F+Steppin%27+With+Lord"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "20:16",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Jimmy Ponder - Peace Movement",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Jimmy+Ponder/_/Peace+Movement"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "20:07",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Jimmy Ponder - Jennifer",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Jimmy+Ponder/_/Jennifer"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "19:59",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Walt Barr - Mystery to me",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Walt+Barr/_/Mystery+to+me"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "19:43",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sade - Jezebel",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sade/_/Jezebel"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "19:37",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sade - The Sweetest Taboo",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sade/_/The+Sweetest+Taboo"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "19:29",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sade - Is It a Crime",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sade/_/Is+It+a+Crime"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "19:14",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sade - Instrumental Jam",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sade/_/Instrumental+Jam"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "19:12",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sade - Mr. Wrong",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sade/_/Mr.+Wrong"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "19:06",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sade - Your Love Is King",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sade/_/Your+Love+Is+King"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "19:01",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sade - Never as Good as the First Time",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sade/_/Never+as+Good+as+the+First+Time"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "18:56",
-      "src_id": 4,
-      "src_type": "lastfm",
-      "text": "Sade - Fear",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://www.last.fm/music/Sade/_/Fear"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "09:00",
-      "src_id": 7,
-      "src_type": "weather",
-      "text": "2026-11-11 晴天 7.8℃ (7.8〜7.8℃)",
-      "is_boost": false,
-      "has_media": false
     }
   ]
 }
