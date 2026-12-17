@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-17T07:00:01.816981+09:00",
+  "generated_at": "2026-12-17T15:00:01.083682+09:00",
   "timeline": [
+    {
+      "date": "2026-12-17",
+      "time": "11:26",
+      "src_id": 2,
+      "src_type": "misskey",
+      "text": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%93%E3%82%A8%E3%83%88_(%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C)　和歌山県にソビエトがあるのを知った",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://tanoshii.site/notes/auui5qo7c3th7brv"
+    },
     {
       "date": "2026-12-17",
       "time": "09:00",
