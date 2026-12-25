@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T23:00:01.447238+09:00",
-  "latest_date": "2026-12-25",
-  "oldest_date": "2026-11-26",
+  "generated_at": "2026-12-26T07:00:01.369417+09:00",
+  "latest_date": "2026-12-26",
+  "oldest_date": "2026-11-27",
   "sources": [
     {
       "id": 2,
@@ -145,15 +145,6 @@
     }
   ],
   "days": {
-    "2026-11-26": {
-      "posts": 5,
-      "plays": 47,
-      "weather": {
-        "icon": "☁️",
-        "desc": "曇りがち",
-        "temp_max": 3.3
-      }
-    },
     "2026-11-27": {
       "posts": 0,
       "plays": 70,
@@ -415,10 +406,20 @@
     "2026-12-25": {
       "posts": 0,
       "plays": 0,
+      "steps": 3181,
       "weather": {
         "icon": "🌧",
         "desc": "強い雨",
         "temp_max": 8.9
+      }
+    },
+    "2026-12-26": {
+      "posts": 0,
+      "plays": 0,
+      "weather": {
+        "icon": "☁️",
+        "desc": "雲",
+        "temp_max": 5.6
       }
     }
   },
