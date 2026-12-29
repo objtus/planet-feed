@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T23:00:01.567530+09:00",
-  "latest_date": "2026-12-29",
-  "oldest_date": "2026-11-30",
+  "generated_at": "2026-12-30T07:00:01.361830+09:00",
+  "latest_date": "2026-12-30",
+  "oldest_date": "2026-12-01",
   "sources": [
     {
       "id": 2,
@@ -159,15 +159,6 @@
     }
   ],
   "days": {
-    "2026-11-30": {
-      "posts": 0,
-      "plays": 9,
-      "weather": {
-        "icon": "☀️",
-        "desc": "晴天",
-        "temp_max": 3.9
-      }
-    },
     "2026-12-01": {
       "posts": 2,
       "plays": 44,
@@ -429,10 +420,20 @@
     "2026-12-29": {
       "posts": 10,
       "plays": 12,
+      "steps": 22,
       "weather": {
         "icon": "☀️",
         "desc": "晴天",
         "temp_max": 1.7
+      }
+    },
+    "2026-12-30": {
+      "posts": 0,
+      "plays": 0,
+      "weather": {
+        "icon": "☀️",
+        "desc": "晴天",
+        "temp_max": 2.2
       }
     }
   },
