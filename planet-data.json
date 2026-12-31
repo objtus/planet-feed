@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-31T23:00:01.888122+09:00",
+  "generated_at": "2027-01-01T07:00:02.019155+09:00",
   "timeline": [
+    {
+      "date": "2027-01-01",
+      "time": "09:00",
+      "src_id": 7,
+      "src_type": "weather",
+      "text": "2027-01-01 小雨 7.0℃ (6.7〜7.2℃)",
+      "is_boost": false,
+      "has_media": false
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:13",
+      "src_id": 2,
+      "src_type": "misskey",
+      "text": "@IamnotHayato@mastodon.social なんこれ",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://tanoshii.site/notes/avf9qen7c3th7xy6",
+      "visibility": "home"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:01",
+      "src_id": 2,
+      "src_type": "misskey",
+      "text": "あけおめ",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://tanoshii.site/notes/avf9a5lac3th7xwl"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:50",
+      "src_id": 18,
+      "src_type": "screen_time",
+      "text": "スクリーンタイム: 0秒",
+      "is_boost": false,
+      "has_media": false
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:10",
+      "src_id": 10,
+      "src_type": "photo",
+      "text": "写真 2枚",
+      "is_boost": false,
+      "has_media": false
+    },
     {
       "date": "2026-12-31",
       "time": "19:32",
@@ -235,6 +283,16 @@
       "is_boost": false,
       "has_media": false,
       "url": "https://tanoshii.site/notes/avdltd7oc3th7sxp"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:00",
+      "src_id": 8,
+      "src_type": "github",
+      "text": "objtus/planet-feed: Push 1件: Update planet feed (2026-12-30 15:00 JST)",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://github.com/objtus/planet-feed"
     },
     {
       "date": "2026-12-30",
@@ -8975,411 +9033,6 @@
       "is_boost": false,
       "has_media": false,
       "url": "https://github.com/objtus/planet-feed"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "23:50",
-      "src_id": 18,
-      "src_type": "screen_time",
-      "text": "スクリーンタイム: 6時間45分",
-      "is_boost": false,
-      "has_media": false
-    },
-    {
-      "date": "2026-12-02",
-      "time": "23:40",
-      "src_id": 9,
-      "src_type": "health",
-      "text": "消費カロリー: 0kcal / 運動: 0分",
-      "is_boost": false,
-      "has_media": false
-    },
-    {
-      "date": "2026-12-02",
-      "time": "23:30",
-      "src_id": 9,
-      "src_type": "health",
-      "text": "歩数: 4,908歩 / 心拍数: 74bpm",
-      "is_boost": false,
-      "has_media": false
-    },
-    {
-      "date": "2026-12-02",
-      "time": "23:10",
-      "src_id": 10,
-      "src_type": "photo",
-      "text": "写真 0枚",
-      "is_boost": false,
-      "has_media": false
-    },
-    {
-      "date": "2026-12-02",
-      "time": "23:00",
-      "src_id": 8,
-      "src_type": "github",
-      "text": "objtus/planet-feed: Push 1件: Update planet feed (2026-12-02 23:00 JST)",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://github.com/objtus/planet-feed"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "15:37",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "超知能AIの興味は - 賢いAIには人類を守る動機がある",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "15:32",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "超知能AIの興味は - 「画面の中」だけでは超知能になれない",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "15:27",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "超知能AIの興味は - 現代AIの源流はアメリカだけじゃない",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "15:26",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "AI研究40年 目指すのは - 自ら賢くなる機械",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "15:24",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "超知能AIの興味は - ChatGPTはまだ序章 AIの“父”が語る次の世界",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "15:16",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "超AI社会 第1集 - 知能爆発",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "15:00",
-      "src_id": 8,
-      "src_type": "github",
-      "text": "objtus/planet-feed: Push 1件: Update planet feed (2026-12-02 15:00 JST)",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://github.com/objtus/planet-feed"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "09:00",
-      "src_id": 7,
-      "src_type": "weather",
-      "text": "2026-12-02 晴天 10.6℃ (10.6〜10.6℃)",
-      "is_boost": false,
-      "has_media": false
-    },
-    {
-      "date": "2026-12-02",
-      "time": "07:00",
-      "src_id": 8,
-      "src_type": "github",
-      "text": "objtus/planet-feed: Push 1件: Update planet feed (2026-12-02 07:00 JST)",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://github.com/objtus/planet-feed"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "06:13",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Gipsy Kings - Inspiration",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "06:04",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Yoshio Suzuki - Morning Picture",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "05:04",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Wes Montgomery - Here's That Rainy Day -  Live London 1965",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:56",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "サンバースト (Sunburst) - Gentle Talk",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:52",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Spirit Blue - desire machine",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:47",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Oneohtrix Point Never - A Barely Lit Path",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:43",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Grimes - Oblivion",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:36",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "George Michael - Cowboys and Angels",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:26",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "threetwenty - undo/redo",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:20",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Tycho - Send and Receive (Chachi Jones remix)",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:09",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Okvsho +experience - Where moments wait & Place of Two",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "04:00",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Yta Jourias - Adome Nyueto (Bosq Edit)",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:53",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "オリヴァー・チーサム - Get Down Saturday Night",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:46",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Earth, Wind & Fire - After the Love Has Gone",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:40",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "The Whispers - Official Channel - Hello Stranger",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:34",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "松下 誠 - Love Was Really Gone (2018 Remaster)",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:26",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Teruo Nakamura - Morning Mist / Steppin' With Lord",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:21",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Gil Scott-Heron - We Almost Lost Detroit",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:17",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Sting - Englishman in New York",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:12",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "パソコン音楽クラブ / PASOCOM MUSIC CLUB - Time to renew",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "03:01",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Oneohtrix Point Never - No Nightmares",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "02:56",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Daft Punk - Instant Crush  ft. Julian Casablancas",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "02:51",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Mount Kimbie - Marilyn ft. Micachu",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "02:46",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Daft Punk - Veridis Quo",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "02:38",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "The Wamdue Kids - In My Soul (3c Deep Mix)",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "02:34",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Sade - Maureen",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "02:25",
-      "src_id": 22,
-      "src_type": "listenbrainz",
-      "text": "Jimmy Ponder - Jennifer",
-      "is_boost": false,
-      "has_media": false,
-      "url": "https://listenbrainz.org/user/idoko/"
     }
   ]
 }
