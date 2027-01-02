@@ -1,6 +1,186 @@
 {
-  "generated_at": "2027-01-02T07:00:01.476758+09:00",
+  "generated_at": "2027-01-02T15:00:01.992433+09:00",
   "timeline": [
+    {
+      "date": "2027-01-02",
+      "time": "12:45",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "annaman music あんなマンミュージック - YOU THE ROCK★＿THE SOUND TRACK '96",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "12:10",
+      "src_id": 2,
+      "src_type": "misskey",
+      "text": "今日VRチャットしようかな",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://tanoshii.site/notes/avherr8gc3th83iz"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:18",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "今後、共演NGで！でもよぉ....今回もありがとなぁ！！！ - 太田上田＃５６５②",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:08",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "えなりはまだ”上田晋也のトリセツ”を解読できない。 - 太田上田＃５６５①",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:57",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "えなりさんの前では意地を張っちゃう！？素直になれない上田晋也５６歳。 - 太田上田＃５６４②",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:49",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "２年ぶり！えなりかずきさんが上田さんへの感謝を伝えにきてくれました。 - 太田上田＃５６４①",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:44",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "日本論の鍵は - 愚かさ",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:41",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - 2027年はどんな年？",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:35",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - 「考える」とは何か",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:31",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - 2027年、AIどうなる？",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:26",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - ゲンロンカフェを作ったきっかけ",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:23",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - 場を持つことの意味",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:17",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - 政治のエンタメ化の危険性",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:13",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "今の30 - 40代について",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:09",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - アメリカ民主党の圧勝",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:08",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - リベラルの弱体化",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:06",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - 高市政権の評価",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:02",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - 事件に対する世間の反応について",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
     {
       "date": "2027-01-02",
       "time": "09:00",
@@ -9,6 +189,26 @@
       "text": "2027-01-02 曇りがち 2.2℃ (2.2〜2.2℃)",
       "is_boost": false,
       "has_media": false
+    },
+    {
+      "date": "2027-01-02",
+      "time": "08:56",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - 陸自三尉死亡事件について",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "08:55",
+      "src_id": 22,
+      "src_type": "listenbrainz",
+      "text": "東浩紀が〈西欧哲学の外部〉に向かう理由｜陸自三尉死亡事件と自衛隊の信認｜政治のエンタメ化を食い止めろ｜ - オープニング",
+      "is_boost": false,
+      "has_media": false,
+      "url": "https://listenbrainz.org/user/idoko/"
     },
     {
       "date": "2027-01-01",
